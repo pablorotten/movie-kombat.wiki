@@ -1,5 +1,5 @@
 
-**Top rated Filter-list of movies ordered by rating.**
+******Top rated Filter-list of movies ordered by rating.**
 
 This filter would gives the client the option to choose the best movies of the moment and use them to create a personalized tournament.
 
@@ -22,14 +22,14 @@ Once applied, the client can choose from this tailored list of the best availabl
 [[Movie](https://developer.themoviedb.org/reference/discover-movie)](https://developer.themoviedb.org/reference/discover-movie)
 
 
-**Movie List**-Get the list of official genres for movies.
+**********Movie List**-Get the list of official genres for movies.
 
 Through this filter we´ll be able to offer the clients a list of genres for movies , for i.e. horror, comedy, fantasy or romance.
 
 
 [Movie list](https://developer.themoviedb.org/reference/genre-movie-list)
 
-****Available Regions-->
+********Available Regions-->
 
 As currently there are many platforms for watching movies which offer different content depending on the region, this filter will offer the option to show and select movies that are available in your region by the watch provider. 
 
