@@ -1,124 +1,130 @@
-* M3GAN
-* Boże Ciało
-* The Last House on the Left
-* Nuit blanche (Sleepless Night)
-* El Club (The Club)
-* Memphis Belle
-* Glory Road
-* Death to Smoochy
-* Logan
-* Memorîzu (Memories)
-* Runaway Jury
-* Sunshine
-* The Assessment
-* From
-* Kingdom of Heaven
-* Explorers
-* Paranormal Activity 2
-* Superman II
-* Passenger 57
-* Bells of St. Mary's
-* The Conjuring (The Warren Files)
-* Cop Land
-* La habitación de al lado
-* Firefox
-* Family Plot
-* The Rite
-* Frenzy
-* The Terminator
-* Busanhaeng
-* Knight and Day (Knight & Day)
-* Heavy
-* Ich seh, Ich seh (Goodnight Mommy)
-* Excalibur
-* Being John Malkovich
-* The Scarlet and the Black
-* Crimson Tide
-* Los Borgia
-* Revenge
-* Born on the Fourth of July
-* Striptease
-* Soundtrack to a Coup d'Etat
-* Psycho
-* The Man Who Knew Too Much
-* Final Destination 5
-* The Emerald Forest
-* Talk to Me
-* Spellbound
-* Wings
-* The Spirit of St. Louis
-* You're Next
-* 3:10 to Yuma
-* Lights Out
-* Megalopolis
-* Malignant
-* Jack
-* L.A. Confidential
-* First Reformed
-* Sicario
-* Mama
-* Robin Hood: Prince of Thieves
-* The Mexican
-* Revenge
-* I See You
-* Stealth
-* Legend
-* Fright Night
-* Boîte noire
-* Europa Report
-* Lost in Translation
-* El crimen del padre Amaro
-* Devil
-* The Wild Robot
-* Snakes on a Plane (Pacific Air Flight 121)
-* Insidious: Chapter 2
-* Enemy of the State
-* Sōsō no Frieren
-* Vertigo
-* Lost Highway
-* Lost in Space
-* Rapito
-* Conan the Barbarian
-* Passion of Mind
-* Verónica
-* The Wolverine (X-Men: Wolverine 2)
-* Heartbreakers
-* Unfriended
-* Cry Macho
-* Scream
-* Crimson Peak
-* Escape Room
-* Heist
-* Insidious
-* Midway
-* Ghostland
-* The 6th Day
-* Vegas
-* The Menu
-* Juror #2
-* Mientras duermes (Sleep Tight)
-* The Invitation
-* Ladyhawke (Lady Hawke)
-* The Apprentice
-* State of Grace
-* Under Suspicion
-* Hodejegerne (Headhunters)
-* Rememory
-* Southern Comfort
-* The Last Witch Hunter
-* High Life
-* Spaceman
-* In the Heart of the Sea
-* Identity
-* The Omen
-* American Hustle
-* Dial M for Murder
-* Absolute Power
-* Walk the Line
-* U.S. Marshals
-* Blue Ruin
-* Strangers on a Train
-* Non-Stop
-* Flow
-* A Quiet Place: Part II
-* The Right Stuff
+L.A. Confidential  
+Escape Room  
+Paranormal Activity 2  
+Final Destination 5  
+From  
+The Omen  
+Europa Report  
+The Scarlet and the Black  
+El crimen del padre Amaro  
+Glory Road  
+Superman II  
+U.S. Marshals  
+First Reformed  
+Passion of Mind  
+Sōsō no Frieren  
+Lights Out  
+
+Soundtrack to a Coup d'Etat  
+Knight and Day  
+Explorers  
+Heist  
+Memphis Belle  
+Bells of St. Mary's  
+A Quiet Place: Part II  
+Born on the Fourth of July  
+Ladyhawke  
+Wings  
+Runaway Jury  
+Megalopolis  
+Heartbreakers  
+Firefox  
+The Invitation  
+High Life  
+
+Sicario  
+You're Next  
+Sunshine  
+The Wolverine  
+Dial M for Murder  
+Vertigo  
+Rapito  
+Identity  
+Boże Ciało  
+The Spirit of St. Louis  
+Spaceman  
+Snakes on a Plane  
+Insidious  
+The Right Stuff  
+The Rite  
+Los Borgia  
+
+Fright Night  
+Frenzy  
+El Club  
+Memorîzu  
+Blue Ruin  
+The Menu  
+Vegas  
+The Assessment  
+Under Suspicion  
+Conan the Barbarian  
+The 6th Day  
+Hodejegerne  
+Enemy of the State  
+The Last House on the Left  
+Strangers on a Train  
+La habitación de al lado  
+
+Midway  
+The Mexican  
+Busanhaeng  
+Passenger 57  
+Ich seh, Ich seh  
+Talk to Me  
+Malignant  
+Crimson Tide  
+Family Plot  
+The Conjuring  
+The Wild Robot  
+The Terminator  
+Jack  
+Cop Land  
+Insidious: Chapter 2  
+Excalibur  
+
+Kingdom of Heaven  
+Verónica  
+Non-Stop  
+The Apprentice  
+I See You  
+The Emerald Forest  
+Mama  
+The Man Who Knew Too Much  
+Flow  
+Unfriended  
+State of Grace  
+Robin Hood: Prince of Thieves  
+The Last Witch Hunter  
+Juror #2  
+Scream  
+M3GAN  
+
+Lost in Space  
+Lost in Translation  
+Stealth  
+Ghostland  
+American Hustle  
+Mientras duermes  
+Crimson Peak  
+Devil  
+Cry Macho  
+Rememory  
+Death to Smoochy  
+Heavy  
+Revenge  
+Spellbound  
+Walk the Line  
+Striptease  
+
+Absolute Power  
+Southern Comfort  
+3:10 to Yuma  
+Psycho  
+Legend  
+In the Heart of the Sea  
+Nuit blanche  
+Being John Malkovich  
+Logan  
+Boîte noire  
+Lost Highway  
