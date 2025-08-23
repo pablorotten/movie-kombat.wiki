@@ -6,13 +6,13 @@ From
 The Omen  
 Europa Report  
 The Scarlet and the Black  
-El crimen del padre Amaro  
+Amaro
 Glory Road  
 Superman II  
 U.S. Marshals  
 First Reformed  
 Passion of Mind  
-Sōsō no Frieren  
+Lost Highway  
 Lights Out  
 
 Soundtrack to a Coup d'Etat  
@@ -127,4 +127,3 @@ Nuit blanche
 Being John Malkovich  
 Logan  
 Boîte noire  
-Lost Highway  
