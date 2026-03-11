@@ -9,7 +9,7 @@
 * Asesinato por decreto
 * Prince of Persia
 * Presunto inocente
-* El pacto
+* Guy Ritchie's The Covenant
 * Ambulance
 * Spider-man lejos de casa
 * Demolicion
