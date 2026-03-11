@@ -6,7 +6,6 @@
 * Anatomia de una caida
 * La estrella azul
 * Werewolf
-* Asesinato por decreto
 * Prince of Persia
 * Presunto inocente
 * Guy Ritchie's The Covenant
