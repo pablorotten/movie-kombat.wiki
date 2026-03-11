@@ -12,7 +12,6 @@
 * Ambulance
 * Spider-man lejos de casa
 * Demolicion
-* Andor
 * Sin tregua
 * A teacher
 * Moon
