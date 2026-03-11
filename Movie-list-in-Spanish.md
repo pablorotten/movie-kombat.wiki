@@ -13,7 +13,7 @@
 * Spider-man lejos de casa
 * Demolicion
 * Sin tregua
-* A teacher
+* El profesor (Detachment)
 * Moon
 * Expediente Anwar
 * El profesor (Detachment)
